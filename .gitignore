@@ -1,0 +1,45 @@
+# Environnement virtuel Python
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# macOS
+.DS_Store
+._*
+
+# Fichiers générés par le pipeline (build/)
+build/*.csv
+build/*.md
+
+# Rapports générés (logs/)
+logs/*.md
+
+# Sorties finales générées
+sorties/*.csv
+sorties/*.md
+sorties/*.txt
+sorties/classes/*
+!sorties/classes/.keep
+
+# Exports ProNote — données réelles non versionnées
+data/pronote/classes/*.csv
+data/pronote/resultats/*.csv
+
+# Fichiers de collecte remplis — données réelles non versionnées
+data/collecte/*.csv
+!data/collecte/.keep
+
+# Fichiers techniques générés depuis la collecte
+data/imports/manifest_imports.csv
+data/imports/choix_options_source.csv
+
+# Fichiers de directives générés depuis la collecte
+# (sauf les référentiels partagés maintenus manuellement)
+data/directives/*.csv
+!data/directives/mapping_options.csv
+!data/directives/matieres_base.csv
+
+# Sauvegardes automatiques créées par collecte.py
+backup_collecte/

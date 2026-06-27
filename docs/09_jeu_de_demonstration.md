@@ -34,8 +34,8 @@ Le dossier associé est :
 Depuis le projet central :
 
 ```bash
-cd "/Volumes/LSC Seagate 4T/3_Templates/scripts/finder/_COLLEGE/constitution_classes/constitution-classes"
-source /Users/ludovicsclain/Documents/virtualenvs/venv_constitution-classes/bin/activate
+cd /chemin/vers/constitution-classes
+source .venv/bin/activate
 
 python scripts/outils/projets.py sync
 python scripts/outils/demo.py creer DEMO

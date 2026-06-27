@@ -68,7 +68,7 @@ export PATH="/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin"
 Puis réactiver l’environnement virtuel :
 
 ```bash
-source /Users/ludovicsclain/Documents/virtualenvs/venv_constitution-classes/bin/activate
+source .venv/bin/activate
 ```
 
 ## 3. Mauvais dossier courant
@@ -90,7 +90,7 @@ pwd
 Revenir au dossier principal :
 
 ```bash
-cd "/Volumes/LSC Seagate 4T/3_Templates/scripts/finder/_COLLEGE/constitution_classes/constitution-classes"
+cd /chemin/vers/constitution-classes
 ```
 
 Vérifier la présence des dossiers attendus :
@@ -115,13 +115,13 @@ openpyxl introuvable
 Activer l’environnement :
 
 ```bash
-source /Users/ludovicsclain/Documents/virtualenvs/venv_constitution-classes/bin/activate
+source .venv/bin/activate
 ```
 
 Le prompt doit commencer par :
 
 ```txt
-(venv_constitution-classes)
+(.venv)
 ```
 
 Vérifier Python :

@@ -18,22 +18,27 @@ Installer l’environnement Python, vérifier que les scripts compilent, puis co
 
 ## Installation
 
-Créer un environnement virtuel Python dédié :
+Se placer dans le dossier du projet :
 
 ```bash
-python3 -m venv /chemin/vers/votre/venv
+cd /chemin/vers/constitution-classes
+```
+
+Créer un environnement virtuel Python à l’intérieur du projet :
+
+```bash
+python3 -m venv .venv
 ```
 
 Activer l’environnement :
 
 ```bash
-source /chemin/vers/votre/venv/bin/activate
+source .venv/bin/activate
 ```
 
-Installer les dépendances depuis le dossier du projet :
+Installer les dépendances :
 
 ```bash
-cd "/chemin/vers/constitution-classes"
 pip install -r requirements.txt
 ```
 
