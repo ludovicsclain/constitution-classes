@@ -1,0 +1,8 @@
+﻿Fichier;Ligne;Niveau;Type contrôle;Message;Valeur;Action conseillée
+direction_manifest_imports.csv;0;INFO;FICHIER;Fichier présent mais sans ligne de donnée.;encodage=utf-8-sig;Aucune action nécessaire si ce fichier n'est pas utilisé cette année.
+direction_structure_classes.csv;0;INFO;FICHIER;Fichier présent mais sans ligne de donnée.;encodage=utf-8-sig;Aucune action nécessaire si ce fichier n'est pas utilisé cette année.
+direction_options_ouvertes.csv;0;INFO;FICHIER;Fichier présent mais sans ligne de donnée.;encodage=utf-8-sig;Aucune action nécessaire si ce fichier n'est pas utilisé cette année.
+direction_choix_options_eleves.csv;0;INFO;FICHIER;Fichier présent mais sans ligne de donnée.;encodage=utf-8-sig;Aucune action nécessaire si ce fichier n'est pas utilisé cette année.
+vie_scolaire_mouvements_eleves.csv;0;INFO;FICHIER;Fichier présent mais sans ligne de donnée.;encodage=utf-8-sig;Aucune action nécessaire si ce fichier n'est pas utilisé cette année.
+vie_scolaire_separer_regrouper.csv;0;INFO;FICHIER;Fichier présent mais sans ligne de donnée.;encodage=utf-8-sig;Aucune action nécessaire si ce fichier n'est pas utilisé cette année.
+suivis_ulis_notifies.csv;0;INFO;FICHIER;Fichier présent mais sans ligne de donnée.;encodage=utf-8-sig;Aucune action nécessaire si ce fichier n'est pas utilisé cette année.

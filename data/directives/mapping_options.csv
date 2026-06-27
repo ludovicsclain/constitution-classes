@@ -1,0 +1,53 @@
+﻿Libellé source;Option canonique;Actif;Commentaire
+BILANGUE ESP;LV1 ESPAGNOL;oui;
+BILANGUE ESPAGNOL;LV1 ESPAGNOL;oui;
+ESPAGNOL LV1;LV1 ESPAGNOL;oui;
+LV1 ESPAGNOL;LV1 ESPAGNOL;oui;
+BILANGUE ALLD;LV1 ALLEMAND;oui;
+BILANGUE ALLEMAND;LV1 ALLEMAND;oui;
+ALLEMAND LV1;LV1 ALLEMAND;oui;
+LV1 ALLEMAND;LV1 ALLEMAND;oui;
+LV2 ESPAGNOL;LV2 ESPAGNOL;oui;
+ESPAGNOL LV2;LV2 ESPAGNOL;oui;
+LV2 ALLD;LV2 ALLEMAND;oui;
+LV2 ALLEMAND;LV2 ALLEMAND;oui;
+ALLEMAND LV2;LV2 ALLEMAND;oui;
+LLC ANGLAIS;LLC ANGLAIS;oui;
+LLC ESPAGNOL;LLC ESPAGNOL;oui;
+LLC CREOLE;LLC CREOLE;oui;
+LCR CREOLE;LLC CREOLE;oui;
+LCA LATIN;LCA LATIN;oui;
+LATIN;LCA LATIN;oui;
+SECTION FOOT;FOOTBALL;oui;
+FOOTBALL;FOOTBALL;oui;
+FOOT;FOOTBALL;oui;
+3PM;3PM;oui;
+3E PREPA METIERS;3PM;oui;
+LV2 NS;LV2 NS;oui;4e - LV2 non suivie
+LV2 NON SUIVIE;LV2 NS;oui;4e - LV2 non suivie
+BILANGUE ESPAGNOL + LLC ESPAGNOL;LV1 ESPAGNOL|LLC ESPAGNOL;oui;4e - libellé composite
+BILANGUE ESPAGNOL + LLC ANGLAIS;LV1 ESPAGNOL|LLC ANGLAIS;oui;4e - libellé composite
+BILANGUE ESPAGNOL + LCA LATIN;LV1 ESPAGNOL|LCA LATIN;oui;4e - libellé composite
+BILANGUE ESPAGNOL + LCR LATIN;LV1 ESPAGNOL|LCA LATIN;oui;4e - variante libellé
+BILANGUE ESPAGNOL + LCR CRÉOLE;LV1 ESPAGNOL|LLC CREOLE;oui;4e - variante libellé
+BILANGUE ESPAGNOL + LLC CRÉOLE;LV1 ESPAGNOL|LLC CREOLE;oui;4e - libellé composite
+BILANGUE ALLEMAND + LLC ANGLAIS;LV1 ALLEMAND|LLC ANGLAIS;oui;4e - libellé composite
+BILANGUE ALLEMAND + LCA LATIN;LV1 ALLEMAND|LCA LATIN;oui;4e - libellé composite
+BILANGUE ALLEMAND + LCR LATIN;LV1 ALLEMAND|LCA LATIN;oui;4e - variante libellé
+LV2 ESPAGNOL + LCA LATIN;LV2 ESPAGNOL|LCA LATIN;oui;4e - libellé composite
+LV2 ESPAGNOL + LCR LATIN;LV2 ESPAGNOL|LCA LATIN;oui;4e - variante libellé
+LV2 ESPAGNOL + LLC CRÉOLE;LV2 ESPAGNOL|LLC CREOLE;oui;4e - libellé composite
+LV2 ESPAGNOL + LLC ANGLAIS;LV2 ESPAGNOL|LLC ANGLAIS;oui;4e - libellé composite
+LV2 ESPAGNOL + LLC ESPAGNOL;LV2 ESPAGNOL|LLC ESPAGNOL;oui;4e - libellé composite
+LV2 ALLEMAND + LCA LATIN;LV2 ALLEMAND|LCA LATIN;oui;4e - libellé composite
+LV2 ALLEMAND + LCR LATIN;LV2 ALLEMAND|LCA LATIN;oui;4e - variante libellé
+ANGLAIS LV1;LV1 ANGLAIS;oui;"Option commune non contraignante ; reconnue puis ignorée si absente de options_par_classe.csv"
+LV1 ANGLAIS;LV1 ANGLAIS;oui;"Option commune non contraignante ; reconnue puis ignorée si absente de options_par_classe.csv"
+AGL1;LV1 ANGLAIS;oui;"Code ProNote possible pour anglais LV1 ; non contraignant si absent de options_par_classe.csv"
+ANGLAIS LV2;LV2 ANGLAIS;oui;"Option commune non contraignante ; reconnue puis ignorée si absente de options_par_classe.csv"
+LV2 ANGLAIS;LV2 ANGLAIS;oui;"Option commune non contraignante ; reconnue puis ignorée si absente de options_par_classe.csv"
+AGL2;LV2 ANGLAIS;oui;"Code ProNote possible pour anglais LV2 ; non contraignant si absent de options_par_classe.csv"
+ANG2;LV2 ANGLAIS;oui;"Code ProNote possible pour anglais LV2 ; non contraignant si absent de options_par_classe.csv"
+ACCOMP. AUX DEVOIRS;ACCOMPAGNEMENT AUX DEVOIRS;oui;"Dispositif non contraignant pour la répartition ; reconnu puis ignoré si absent de options_par_classe.csv"
+ACCOMPAGNEMENT AUX DEVOIRS;ACCOMPAGNEMENT AUX DEVOIRS;oui;"Dispositif non contraignant pour la répartition ; reconnu puis ignoré si absent de options_par_classe.csv"
+DEVOIRS FAITS;ACCOMPAGNEMENT AUX DEVOIRS;oui;"Dispositif non contraignant pour la répartition ; reconnu puis ignoré si absent de options_par_classe.csv"
